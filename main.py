@@ -7,7 +7,8 @@ DATA_FILE = "waste_data.txt"
 CATEGORIES = {
     "1": ("Biodegradable", "Compost it or send it to an organic-waste facility."),
     "2": ("Recyclable", "Clean and separate it for an authorized recycling center."),
-    "3": ("Non-recyclable", "Use the local municipal disposal process.")
+    "3": ("Non-recyclable", "Use the local municipal disposal process."),
+    "4": ("Hazardous", "Keep it safely packaged and use a specialist household hazardous-waste collection.")
 }
 
 
@@ -117,7 +118,8 @@ def show_disposal_guide():
     examples = {
         "Biodegradable": "Fruit and vegetable peels, food scraps, dry leaves.",
         "Recyclable": "Clean paper, cardboard, glass bottles, metal cans.",
-        "Non-recyclable": "Mixed or contaminated waste that cannot be recycled locally."
+        "Non-recyclable": "Mixed or contaminated waste that cannot be recycled locally.",
+        "Hazardous": "Household batteries, paint, cleaning chemicals, fluorescent bulbs."
     }
     for category, guidance in examples.items():
         print(f"\n{category}")
